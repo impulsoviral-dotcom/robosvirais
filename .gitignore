@@ -1,0 +1,29 @@
+# Arquivos desnecessários para o deploy
+*.pdf
+*.bat
+*.exe
+*.rtf
+*.txt
+.env
+package-lock.json
+package.json
+server.js
+
+# Outros projetos (manter apenas Método 50K)
+vestes-de-coragem*
+harmonize*
+roupa-velha*
+cura-maes*
+index.html
+script.js
+styles.css
+
+# Imagens não relacionadas
+*.avif
+*.jpg
+*.svg
+
+# Arquivos temporários
+node_modules/
+.DS_Store
+Thumbs.db
