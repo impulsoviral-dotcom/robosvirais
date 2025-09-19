@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robôs do Curso 50k - Todos em Um Lugar</title>
+    <link rel="stylesheet" href="robos-50k-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-robot"></i>
+                <h1>Robôs 50k</h1>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link active">Início</a>
+                <a href="#robots" class="nav-link">Robôs</a>
+                <a href="#about" class="nav-link">Sobre</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Todos os Robôs do Curso 50k</h2>
+                    <p>Acesse todas as ferramentas de automação e criação de conteúdo em um só lugar</p>
+                    <a href="#robots" class="cta-button">
+                        <i class="fas fa-rocket"></i>
+                        Explorar Robôs
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="robots" class="robots-section">
+            <div class="container">
+                <h2 class="section-title">Robôs Disponíveis</h2>
+                <div class="robots-grid">
+                    
+                    <!-- Robô 1: Gerador de Headlines -->
+                    <div class="robot-card" data-robot="headlines">
+                        <div class="robot-icon">
+                            <i class="fas fa-heading"></i>
+                        </div>
+                        <h3>Gerador de Headlines</h3>
+                        <p>Crie títulos magnéticos que convertem</p>
+                        <button class="robot-btn" onclick="openRobot('headlines')">
+                            <i class="fas fa-play"></i>
+                            Usar Robô
+                        </button>
+                    </div>
+
+                    <!-- Robô 2: Criador de Scripts -->
+                    <div class="robot-card" data-robot="scripts">
+                        <div class="robot-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h3>Criador de Scripts</h3>
+                        <p>Scripts para vídeos e apresentações</p>
+                        <button class="robot-btn" onclick="openRobot('scripts')">
+                            <i class="fas fa-play"></i>
+                            Usar Robô
+                        </button>
+                    </div>
+
+                    <!-- Robô 3: Gerador de Posts -->
+                    <div class="robot-card" data-robot="posts">
+                        <div class="robot-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <h3>Gerador de Posts</h3>
+                        <p>Posts para redes sociais que engajam</p>
+                        <button class="robot-btn" onclick="openRobot('posts')">
+                            <i class="fas fa-play"></i>
+                            Usar Robô
+                        </button>
+                    </div>
+
+                    <!-- Robô 4: Criador de E-mails -->
+                    <div class="robot-card" data-robot="emails">
+                        <div class="robot-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Criador de E-mails</h3>
+                        <p>E-mails de vendas que convertem</p>
+                        <button class="robot-btn" onclick="openRobot('emails')">
+                            <i class="fas fa-play"></i>
+                            Usar Robô
+                        </button>
+                    </div>
+
+                    <!-- Robô 5: Gerador de Anúncios -->
+                    <div class="robot-card" data-robot="ads">
+                        <div class="robot-icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3>Gerador de Anúncios</h3>
+                        <p>Anúncios para Facebook e Google Ads</p>
+                        <button class="robot-btn" onclick="openRobot('ads')">
+                            <i class="fas fa-play"></i>
+                            Usar Robô
+                        </button>
+                    </div>
+
+                    <!-- Robô 6: Criador de Landing Pages -->
+                    <div class="robot-card" data-robot="landing">
+                        <div class="robot-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h3>Criador de Landing Pages</h3>
+                        <p>Páginas de captura otimizadas</p>
+                        <button class="robot-btn" onclick="openRobot('landing')">
+                            <i class="fas fa-play"></i>
+                            Usar Robô
+                        </button>
+                    </div>
+
+                    <!-- Robô 7: Gerador de Webinars -->
+                    <div class="robot-card" data-robot="webinars">
+                        <div class="robot-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3>Gerador de Webinars</h3>
+                        <p>Estrutura completa para webinars</p>
+                        <button class="robot-btn" onclick="openRobot('webinars')">
+                            <i class="fas fa-play"></i>
+                            Usar Robô
+                        </button>
+                    </div>
+
+                    <!-- Robô 8: Criador de Funis -->
+                    <div class="robot-card" data-robot="funnels">
+                        <div class="robot-icon">
+                            <i class="fas fa-filter"></i>
+                        </div>
+                        <h3>Criador de Funis</h3>
+                        <p>Funis de vendas completos</p>
+                        <button class="robot-btn" onclick="openRobot('funnels')">
+                            <i class="fas fa-play"></i>
+                            Usar Robô
+                        </button>
+                    </div>
+
+                    <!-- Robô 9: Gerador de Storytelling -->
+                    <div class="robot-card" data-robot="storytelling">
+                        <div class="robot-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3>Gerador de Storytelling</h3>
+                        <p>Histórias que vendem e conectam</p>
+                        <button class="robot-btn" onclick="openRobot('storytelling')">
+                            <i class="fas fa-play"></i>
+                            Usar Robô
+                        </button>
+                    </div>
+
+                    <!-- Robô 10: Criador de Objeções -->
+                    <div class="robot-card" data-robot="objections">
+                        <div class="robot-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Criador de Objeções</h3>
+                        <p>Respostas para objeções comuns</p>
+                        <button class="robot-btn" onclick="openRobot('objections')">
+                            <i class="fas fa-play"></i>
+                            Usar Robô
+                        </button>
+                    </div>
+
+                    <!-- Robô 11: Gerador de VSL -->
+                    <div class="robot-card" data-robot="vsl">
+                        <div class="robot-icon">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <h3>Gerador de VSL</h3>
+                        <p>Video Sales Letters que convertem</p>
+                        <button class="robot-btn" onclick="openRobot('vsl')">
+                            <i class="fas fa-play"></i>
+                            Usar Robô
+                        </button>
+                    </div>
+
+                    <!-- Robô 12: Criador de Sequências -->
+                    <div class="robot-card" data-robot="sequences">
+                        <div class="robot-icon">
+                            <i class="fas fa-list-ol"></i>
+                        </div>
+                        <h3>Criador de Sequências</h3>
+                        <p>Sequências de e-mail marketing</p>
+                        <button class="robot-btn" onclick="openRobot('sequences')">
+                            <i class="fas fa-play"></i>
+                            Usar Robô
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal para Robôs -->
+        <div id="robotModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 id="modalTitle">Robô</h3>
+                    <span class="close" onclick="closeModal()">&times;</span>
+                </div>
+                <div class="modal-body" id="modalBody">
+                    <!-- Conteúdo do robô será carregado aqui -->
+                </div>
+            </div>
+        </div>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>Sobre os Robôs 50k</h2>
+                <p>Esta plataforma reúne todos os robôs de automação e criação de conteúdo do curso 50k em um só lugar. Cada robô foi desenvolvido para otimizar uma área específica do marketing digital, desde a criação de headlines até funis completos de vendas.</p>
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-lightning-bolt"></i>
+                        <h4>Rápido</h4>
+                        <p>Gere conteúdo em segundos</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-target"></i>
+                        <h4>Preciso</h4>
+                        <p>Resultados otimizados para conversão</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-cogs"></i>
+                        <h4>Completo</h4>
+                        <p>Todos os robôs em uma plataforma</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Robôs 50k. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="robos-50k-script.js"></script>
+</body>
+</html>
