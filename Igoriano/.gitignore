@@ -1,0 +1,51 @@
+# Arquivos de configuração sensíveis
+config/database.php
+.env
+*.env
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.temp
+/logs/
+/tmp/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependências e cache
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+
+# Uploads e arquivos de usuário
+/uploads/
+/files/
+/storage/
+
+# Backups de banco de dados
+*.sql.backup
+*.dump
+*.bak
+
+# Arquivos de sessão PHP
+/sessions/
+/tmp/sess_*
+
+# Arquivos específicos do Windows
+*.lnk
+ehthumbs.db
+
+# Arquivos específicos do projeto
+/config/local.php
+/config/production.php

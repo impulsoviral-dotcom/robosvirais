@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Ferramentas IA - TRAE</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .status-indicator {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,255,255,0.2);
+            padding: 8px 16px;
+            border-radius: 20px;
+            margin-top: 10px;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #4ade80;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .tool-card {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 48px rgba(0,0,0,0.15);
+        }
+
+        .tool-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .tool-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+
+        .gemini-icon { background: linear-gradient(135deg, #4285f4, #34a853); }
+        .igoriano-icon { background: linear-gradient(135deg, #ff6b6b, #feca57); }
+        .robots-icon { background: linear-gradient(135deg, #a8e6cf, #88d8c0); }
+        .analytics-icon { background: linear-gradient(135deg, #ff9ff3, #f368e0); }
+
+        .tool-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #1f2937;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 500;
+            color: #374151;
+        }
+
+        .form-input, .form-textarea, .form-select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-input:focus, .form-textarea:focus, .form-select:focus {
+            outline: none;
+            border-color: #6366f1;
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 16px rgba(99, 102, 241, 0.4);
+        }
+
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .result-area {
+            margin-top: 16px;
+            padding: 16px;
+            background: #f8fafc;
+            border-radius: 8px;
+            border-left: 4px solid #6366f1;
+            display: none;
+        }
+
+        .result-area.show {
+            display: block;
+        }
+
+        .result-title {
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #1f2937;
+        }
+
+        .result-content {
+            white-space: pre-wrap;
+            line-height: 1.6;
+            color: #4b5563;
+        }
+
+        .loading {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .spinner {
+            width: 16px;
+            height: 16px;
+            border: 2px solid #ffffff40;
+            border-top: 2px solid #ffffff;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .metodologias-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+
+        .metodologia-btn {
+            padding: 8px 12px;
+            border: 2px solid #e5e7eb;
+            background: white;
+            border-radius: 6px;
+            cursor: pointer;
+            text-align: center;
+            font-size: 12px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .metodologia-btn.active {
+            border-color: #6366f1;
+            background: #6366f1;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .tools-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 Dashboard de Ferramentas IA</h1>
+            <p>Integração completa com Gemini, OpenAI e Método Igoriano</p>
+            <div class="status-indicator">
+                <div class="status-dot" id="statusDot"></div>
+                <span id="statusText">Verificando conexão...</span>
+            </div>
+        </div>
+
+        <div class="tools-grid">
+            <!-- Gemini Text Generation -->
+            <div class="tool-card">
+                <div class="tool-header">
+                    <div class="tool-icon gemini-icon">🧠</div>
+                    <div class="tool-title">Geração de Texto Gemini</div>
+                </div>
+                <form id="geminiForm">
+                    <div class="form-group">
+                        <label class="form-label">Prompt</label>
+                        <textarea class="form-textarea" id="geminiPrompt" placeholder="Digite seu prompt aqui..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Temperatura (0.0 - 1.0)</label>
+                        <input type="number" class="form-input" id="geminiTemp" min="0" max="1" step="0.1" value="0.7">
+                    </div>
+                    <button type="submit" class="btn">Gerar Texto</button>
+                </form>
+                <div class="result-area" id="geminiResult">
+                    <div class="result-title">Resultado:</div>
+                    <div class="result-content" id="geminiContent"></div>
+                </div>
+            </div>
+
+            <!-- Método Igoriano -->
+            <div class="tool-card">
+                <div class="tool-header">
+                    <div class="tool-icon igoriano-icon">🎯</div>
+                    <div class="tool-title">Criador de Anúncios Igoriano</div>
+                </div>
+                <form id="igorianoForm">
+                    <div class="form-group">
+                        <label class="form-label">Metodologia</label>
+                        <div class="metodologias-grid">
+                            <div class="metodologia-btn active" data-metodologia="NAIE">NAIE 2.0</div>
+                            <div class="metodologia-btn" data-metodologia="Alavanca Fatal">Alavanca Fatal</div>
+                            <div class="metodologia-btn" data-metodologia="Padrão">Padrão</div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Produto/Serviço</label>
+                        <input type="text" class="form-input" id="igorianoProduct" placeholder="Ex: Curso de Marketing Digital">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Público-Alvo</label>
+                        <input type="text" class="form-input" id="igorianoAudience" placeholder="Ex: Empreendedores digitais">
+                    </div>
+                    <button type="submit" class="btn">Criar Anúncio</button>
+                </form>
+                <div class="result-area" id="igorianoResult">
+                    <div class="result-title">Anúncio Criado:</div>
+                    <div class="result-content" id="igorianoContent"></div>
+                </div>
+            </div>
+
+            <!-- Análise de Conteúdo -->
+            <div class="tool-card">
+                <div class="tool-header">
+                    <div class="tool-icon analytics-icon">📊</div>
+                    <div class="tool-title">Análise de Conteúdo</div>
+                </div>
+                <form id="analysisForm">
+                    <div class="form-group">
+                        <label class="form-label">Conteúdo para Análise</label>
+                        <textarea class="form-textarea" id="analysisContent" placeholder="Cole o conteúdo que deseja analisar..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Tipo de Análise</label>
+                        <select class="form-select" id="analysisType">
+                            <option value="summary">Resumo</option>
+                            <option value="sentiment">Análise de Sentimento</option>
+                            <option value="keywords">Palavras-chave</option>
+                            <option value="topics">Tópicos Principais</option>
+                            <option value="quality">Qualidade do Conteúdo</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn">Analisar</button>
+                </form>
+                <div class="result-area" id="analysisResult">
+                    <div class="result-title">Análise:</div>
+                    <div class="result-content" id="analysisResultContent"></div>
+                </div>
+            </div>
+
+            <!-- Otimização de Robôs -->
+            <div class="tool-card">
+                <div class="tool-header">
+                    <div class="tool-icon robots-icon">🤖</div>
+                    <div class="tool-title">Otimizador de Robôs</div>
+                </div>
+                <form id="robotForm">
+                    <div class="form-group">
+                        <label class="form-label">Tipo de Robô</label>
+                        <select class="form-select" id="robotType">
+                            <option value="ChatGPT">ChatGPT</option>
+                            <option value="Claude">Claude</option>
+                            <option value="Midjourney">Midjourney</option>
+                            <option value="DALL-E">DALL-E</option>
+                            <option value="Copy.ai">Copy.ai</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Prompt Atual</label>
+                        <textarea class="form-textarea" id="robotPrompt" placeholder="Cole o prompt que deseja otimizar..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Objetivo</label>
+                        <select class="form-select" id="robotGoal">
+                            <option value="conversão">Aumentar Conversão</option>
+                            <option value="engajamento">Melhorar Engajamento</option>
+                            <option value="clareza">Aumentar Clareza</option>
+                            <option value="criatividade">Mais Criatividade</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn">Otimizar Prompt</button>
+                </form>
+                <div class="result-area" id="robotResult">
+                    <div class="result-title">Prompt Otimizado:</div>
+                    <div class="result-content" id="robotContent"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Estado da aplicação
+        let selectedMetodologia = 'NAIE';
+        let apiBaseUrl = 'http://localhost:3000/api';
+
+        // Verificar status da API
+        async function checkApiStatus() {
+            try {
+                const response = await fetch(`${apiBaseUrl}/status`);
+                const data = await response.json();
+                
+                const statusDot = document.getElementById('statusDot');
+                const statusText = document.getElementById('statusText');
+                
+                if (data.status === 'online') {
+                    statusDot.style.background = '#4ade80';
+                    statusText.textContent = `Online - Gemini: ${data.services.gemini ? 'Ativo' : 'Inativo'}`;
+                } else {
+                    statusDot.style.background = '#ef4444';
+                    statusText.textContent = 'Offline';
+                }
+            } catch (error) {
+                const statusDot = document.getElementById('statusDot');
+                const statusText = document.getElementById('statusText');
+                statusDot.style.background = '#ef4444';
+                statusText.textContent = 'Erro de Conexão';
+            }
+        }
+
+        // Seleção de metodologia
+        document.querySelectorAll('.metodologia-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.metodologia-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                selectedMetodologia = btn.dataset.metodologia;
+            });
+        });
+
+        // Função para mostrar loading
+        function showLoading(button) {
+            const originalText = button.textContent;
+            button.innerHTML = '<div class="loading"><div class="spinner"></div>Processando...</div>';
+            button.disabled = true;
+            return originalText;
+        }
+
+        // Função para esconder loading
+        function hideLoading(button, originalText) {
+            button.textContent = originalText;
+            button.disabled = false;
+        }
+
+        // Função para mostrar resultado
+        function showResult(resultId, content) {
+            const resultArea = document.getElementById(resultId);
+            const resultContent = resultArea.querySelector('.result-content');
+            resultContent.textContent = content;
+            resultArea.classList.add('show');
+        }
+
+        // Form handlers
+        document.getElementById('geminiForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const button = e.target.querySelector('.btn');
+            const originalText = showLoading(button);
+
+            try {
+                const response = await fetch(`${apiBaseUrl}/gemini/generate`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        prompt: document.getElementById('geminiPrompt').value,
+                        temperature: parseFloat(document.getElementById('geminiTemp').value)
+                    })
+                });
+
+                const data = await response.json();
+                showResult('geminiResult', data.generated_text);
+            } catch (error) {
+                showResult('geminiResult', `Erro: ${error.message}`);
+            } finally {
+                hideLoading(button, originalText);
+            }
+        });
+
+        document.getElementById('igorianoForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const button = e.target.querySelector('.btn');
+            const originalText = showLoading(button);
+
+            try {
+                const response = await fetch(`${apiBaseUrl}/igoriano/create-ad`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        produto: document.getElementById('igorianoProduct').value,
+                        publico: document.getElementById('igorianoAudience').value,
+                        metodologia: selectedMetodologia
+                    })
+                });
+
+                const data = await response.json();
+                showResult('igorianoResult', data.anuncio);
+            } catch (error) {
+                showResult('igorianoResult', `Erro: ${error.message}`);
+            } finally {
+                hideLoading(button, originalText);
+            }
+        });
+
+        document.getElementById('analysisForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const button = e.target.querySelector('.btn');
+            const originalText = showLoading(button);
+
+            try {
+                const response = await fetch(`${apiBaseUrl}/gemini/analyze`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        content: document.getElementById('analysisContent').value,
+                        analysisType: document.getElementById('analysisType').value
+                    })
+                });
+
+                const data = await response.json();
+                showResult('analysisResult', data.analysis);
+            } catch (error) {
+                showResult('analysisResult', `Erro: ${error.message}`);
+            } finally {
+                hideLoading(button, originalText);
+            }
+        });
+
+        document.getElementById('robotForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const button = e.target.querySelector('.btn');
+            const originalText = showLoading(button);
+
+            try {
+                const response = await fetch(`${apiBaseUrl}/robots/optimize`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        robotType: document.getElementById('robotType').value,
+                        currentPrompt: document.getElementById('robotPrompt').value,
+                        goal: document.getElementById('robotGoal').value
+                    })
+                });
+
+                const data = await response.json();
+                showResult('robotResult', data.optimizedPrompt);
+            } catch (error) {
+                showResult('robotResult', `Erro: ${error.message}`);
+            } finally {
+                hideLoading(button, originalText);
+            }
+        });
+
+        // Inicializar
+        checkApiStatus();
+        setInterval(checkApiStatus, 30000); // Verificar status a cada 30 segundos
+    </script>
+</body>
+</html>

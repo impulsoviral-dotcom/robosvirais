@@ -1,0 +1,84 @@
+{
+  "name": "Playwright MCP - Projeto TRAE",
+  "version": "1.0.0",
+  "description": "Configuração MCP para testes automatizados do Método Igoriano",
+  "playwright": {
+    "version": "latest",
+    "browsers": ["chromium", "firefox", "webkit"],
+    "config": "./playwright.config.js",
+    "testDir": "./tests"
+  },
+  "servers": {
+    "development": {
+      "url": "http://localhost:8006",
+      "command": "python -m http.server 8006 --directory \"Igoriano\"",
+      "timeout": 120000
+    },
+    "php_backend": {
+      "url": "http://localhost:8005",
+      "command": "python -m http.server 8005 --directory \"Igoriano/php-app\"",
+      "timeout": 60000
+    }
+  },
+  "test_suites": {
+    "smoke": {
+      "description": "Testes básicos de funcionamento",
+      "files": ["tests/metodo-igoriano.spec.js"],
+      "browsers": ["chromium"]
+    },
+    "full": {
+      "description": "Suite completa de testes",
+      "files": ["tests/*.spec.js"],
+      "browsers": ["chromium", "firefox", "webkit"]
+    },
+    "visual": {
+      "description": "Testes visuais e screenshots",
+      "files": ["tests/visual-tests.spec.js"],
+      "browsers": ["chromium"]
+    },
+    "api": {
+      "description": "Testes de API e backend",
+      "files": ["tests/api-tests.spec.js"],
+      "browsers": ["chromium"]
+    }
+  },
+  "reporting": {
+    "html": true,
+    "json": true,
+    "junit": false
+  },
+  "features": {
+    "screenshots": true,
+    "video": "retain-on-failure",
+    "trace": "on-first-retry",
+    "parallel": true,
+    "retries": 2
+  },
+  "environments": {
+    "local": {
+      "baseURL": "http://localhost:8006",
+      "workers": 4
+    },
+    "ci": {
+      "baseURL": "http://localhost:8006",
+      "workers": 1,
+      "retries": 3
+    }
+  },
+  "commands": {
+    "install": "npm install --save-dev @playwright/test playwright",
+    "install_browsers": "npx playwright install",
+    "run_tests": "npx playwright test",
+    "run_headed": "npx playwright test --headed",
+    "run_ui": "npx playwright test --ui",
+    "debug": "npx playwright test --debug",
+    "codegen": "npx playwright codegen localhost:8006",
+    "report": "npx playwright show-report"
+  },
+  "mcp_integration": {
+    "enabled": true,
+    "auto_start_servers": true,
+    "auto_run_tests": false,
+    "notification_level": "errors_only"
+  }
+}

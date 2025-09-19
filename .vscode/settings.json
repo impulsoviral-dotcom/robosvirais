@@ -1,0 +1,21 @@
+{
+  "chat.tools.autoApprove": true,
+  "chat.agent.maxRequests": 100,
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": true,
+    "source.organizeImports": true
+  },
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "git.autofetch": true,
+  "git.enableSmartCommit": true,
+  "workbench.colorTheme": "Default Dark+",
+  "editor.minimap.enabled": true,
+  "editor.wordWrap": "on",
+  "editor.lineNumbers": "on",
+  "editor.rulers": [80, 120],
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false
+}

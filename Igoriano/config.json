@@ -1,0 +1,10 @@
+{
+  "projeto": "Igoriano",
+  "versao": "1.0.0",
+  "git_learning": true,
+  "comandos_aprendidos": [
+    "git status",
+    "git add",
+    "git commit"
+  ]
+}

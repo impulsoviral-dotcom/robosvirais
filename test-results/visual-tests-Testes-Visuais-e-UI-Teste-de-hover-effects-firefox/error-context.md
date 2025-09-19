@@ -1,0 +1,417 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - heading " Método Igoriano" [level=1] [ref=e6]:
+          - generic [ref=e7]: 
+          - text: Método Igoriano
+        - list [ref=e8]:
+          - listitem [ref=e9]:
+            - link "Início" [ref=e10] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=e11]:
+            - link "Metodologia " [ref=e12] [cursor=pointer]:
+              - /url: "#metodologia"
+              - text: Metodologia
+              - generic [ref=e13] [cursor=pointer]: 
+          - listitem [ref=e14]:
+            - link "Robôs IA " [ref=e15] [cursor=pointer]:
+              - /url: "#robos"
+              - text: Robôs IA
+              - generic [ref=e16] [cursor=pointer]: 
+          - listitem [ref=e17]:
+            - link "Ferramentas" [ref=e18] [cursor=pointer]:
+              - /url: "#ferramentas"
+          - listitem [ref=e19]:
+            - link "Funil Completo" [ref=e20] [cursor=pointer]:
+              - /url: "#funil"
+          - listitem [ref=e21]:
+            - link "Planilha" [ref=e22] [cursor=pointer]:
+              - /url: "#planilha"
+          - listitem [ref=e23]:
+            - link "Contato" [ref=e24] [cursor=pointer]:
+              - /url: "#contato"
+          - listitem [ref=e25]:
+            - link " Acessar Agora" [ref=e26] [cursor=pointer]:
+              - /url: "#planilha"
+              - generic [ref=e27] [cursor=pointer]: 
+              - text: Acessar Agora
+  - generic [ref=e30]:
+    - heading "Método Igoriano Nunca Mais Trave para Fazer ANÚNCIOS" [level=1] [ref=e31]:
+      - generic [ref=e32]: Método Igoriano
+      - text: Nunca Mais Trave para Fazer
+      - generic [ref=e33]: ANÚNCIOS
+    - paragraph [ref=e34]: Sistema completo com robôs exclusivos, metodologias comprovadas e ferramentas que transformam sua estratégia de marketing digital em máquina de resultados.
+    - generic [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]: 50K+
+        - generic [ref=e38]: Alunos Transformados
+      - generic [ref=e39]:
+        - generic [ref=e40]: 15+
+        - generic [ref=e41]: Robôs Exclusivos
+      - generic [ref=e42]:
+        - generic [ref=e43]: 100%
+        - generic [ref=e44]: Metodologia Testada
+    - generic [ref=e45]:
+      - link " Acessar Planilha Completa" [ref=e46] [cursor=pointer]:
+        - /url: "#planilha"
+        - generic [ref=e47] [cursor=pointer]: 
+        - text: Acessar Planilha Completa
+      - link " Ver Robôs Exclusivos" [ref=e48] [cursor=pointer]:
+        - /url: "#robos"
+        - generic [ref=e49] [cursor=pointer]: 
+        - text: Ver Robôs Exclusivos
+  - generic [ref=e51]:
+    - heading "A Metodologia que Revoluciona Anúncios" [level=2] [ref=e52]
+    - paragraph [ref=e53]: Sistema completo baseado em IA e estratégias comprovadas
+    - generic [ref=e54]:
+      - generic [ref=e55]:
+        - generic [ref=e57]: 
+        - heading "Funil Igoriano em Perspectiva" [level=3] [ref=e58]
+        - paragraph [ref=e59]: Metodologia exclusiva que transforma a forma como você enxerga e constrói funis de vendas, com foco em resultados práticos e escaláveis.
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - generic [ref=e62]: 
+            - text: Visão 360° do funil
+          - generic [ref=e63]:
+            - generic [ref=e64]: 
+            - text: Estratégias de conversão
+          - generic [ref=e65]:
+            - generic [ref=e66]: 
+            - text: Otimização contínua
+      - generic [ref=e67]:
+        - generic [ref=e69]: 
+        - heading "NAIE 2.0" [level=3] [ref=e70]
+        - paragraph [ref=e71]: Sistema avançado de criação de anúncios que nunca falha. Baseado em neurociência aplicada e inteligência emocional.
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - generic [ref=e74]: 
+            - text: Neurociência aplicada
+          - generic [ref=e75]:
+            - generic [ref=e76]: 
+            - text: Inteligência emocional
+          - generic [ref=e77]:
+            - generic [ref=e78]: 
+            - text: Resultados garantidos
+      - generic [ref=e79]:
+        - generic [ref=e81]: 
+        - heading "Carrossel de Reels" [level=3] [ref=e82]
+        - paragraph [ref=e83]: Estratégia exclusiva para criar conteúdo viral que gera engajamento massivo e conversões automáticas.
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - generic [ref=e86]: 
+            - text: Conteúdo viral
+          - generic [ref=e87]:
+            - generic [ref=e88]: 
+            - text: Engajamento massivo
+          - generic [ref=e89]:
+            - generic [ref=e90]: 
+            - text: Conversões automáticas
+  - generic [ref=e92]:
+    - heading "Robôs Exclusivos do Método Igoriano" [level=2] [ref=e93]
+    - paragraph [ref=e94]: Inteligência artificial especializada para cada etapa do seu negócio
+    - generic [ref=e95]:
+      - generic [ref=e96]:
+        - generic [ref=e97]:
+          - generic [ref=e98]: 
+          - heading "Dom Palavrão da Copy" [level=3] [ref=e99]
+          - generic [ref=e100]: Mais Usado
+        - paragraph [ref=e101]: Especialista em copywriting que cria textos persuasivos e páginas de vendas que convertem.
+        - generic [ref=e102]:
+          - generic [ref=e103]:
+            - generic [ref=e104]: 
+            - text: Copy de alta conversão
+          - generic [ref=e105]:
+            - generic [ref=e106]: 
+            - text: Páginas de vendas
+          - generic [ref=e107]:
+            - generic [ref=e108]: 
+            - text: Headlines magnéticas
+        - link " Acessar Dom Palavrão" [ref=e109] [cursor=pointer]:
+          - /url: https://chatgpt.com/g/g-681043a37a3c819199a1074ab2e91fac-dom-palavrao-da-copy
+          - generic [ref=e110] [cursor=pointer]: 
+          - text: Acessar Dom Palavrão
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - generic [ref=e113]: 
+          - heading "Designer Criativo" [level=3] [ref=e114]
+        - paragraph [ref=e115]: IA especializada em design visual que cria layouts profissionais e materiais gráficos impactantes.
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - generic [ref=e118]: 
+            - text: Design profissional
+          - generic [ref=e119]:
+            - generic [ref=e120]: 
+            - text: Layouts responsivos
+          - generic [ref=e121]:
+            - generic [ref=e122]: 
+            - text: Identidade visual
+        - link " Acessar Designer" [ref=e123] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e124] [cursor=pointer]: 
+          - text: Acessar Designer
+      - generic [ref=e125]:
+        - generic [ref=e126]:
+          - generic [ref=e127]: 
+          - heading "Criador de Bônus" [level=3] [ref=e128]
+        - paragraph [ref=e129]: Gera bônus irresistíveis e order bumps que aumentam o ticket médio das suas vendas.
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - generic [ref=e132]: 
+            - text: Bônus irresistíveis
+          - generic [ref=e133]:
+            - generic [ref=e134]: 
+            - text: Order bumps
+          - generic [ref=e135]:
+            - generic [ref=e136]: 
+            - text: Aumento de ticket
+        - link " Acessar Criador" [ref=e137] [cursor=pointer]:
+          - /url: https://chatgpt.com/g/g-gYZKgxBX6-criador-de-bonus-e-order-bumps
+          - generic [ref=e138] [cursor=pointer]: 
+          - text: Acessar Criador
+      - generic [ref=e139]:
+        - generic [ref=e140]:
+          - generic [ref=e141]: 
+          - heading "Especialista em Anúncios" [level=3] [ref=e142]
+        - paragraph [ref=e143]: Cria campanhas de anúncios otimizadas para Facebook, Instagram e Google Ads com ROI garantido.
+        - generic [ref=e144]:
+          - generic [ref=e145]:
+            - generic [ref=e146]: 
+            - text: Campanhas otimizadas
+          - generic [ref=e147]:
+            - generic [ref=e148]: 
+            - text: ROI garantido
+          - generic [ref=e149]:
+            - generic [ref=e150]: 
+            - text: Multi-plataforma
+        - link " Acessar Especialista" [ref=e151] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e152] [cursor=pointer]: 
+          - text: Acessar Especialista
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - generic [ref=e155]: 
+          - heading "Analista de Métricas" [level=3] [ref=e156]
+        - paragraph [ref=e157]: Interpreta dados e métricas para otimizar campanhas e maximizar resultados continuamente.
+        - generic [ref=e158]:
+          - generic [ref=e159]:
+            - generic [ref=e160]: 
+            - text: Análise de dados
+          - generic [ref=e161]:
+            - generic [ref=e162]: 
+            - text: Otimização contínua
+          - generic [ref=e163]:
+            - generic [ref=e164]: 
+            - text: Relatórios detalhados
+        - link " Acessar Analista" [ref=e165] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e166] [cursor=pointer]: 
+          - text: Acessar Analista
+      - generic [ref=e167]:
+        - generic [ref=e168]:
+          - generic [ref=e169]: 
+          - heading "Criador de Conteúdo" [level=3] [ref=e170]
+        - paragraph [ref=e171]: Desenvolve estratégias de conteúdo viral para redes sociais e campanhas de engajamento.
+        - generic [ref=e172]:
+          - generic [ref=e173]:
+            - generic [ref=e174]: 
+            - text: Conteúdo viral
+          - generic [ref=e175]:
+            - generic [ref=e176]: 
+            - text: Estratégias de engajamento
+          - generic [ref=e177]:
+            - generic [ref=e178]: 
+            - text: Multi-formato
+        - link " Acessar Criador" [ref=e179] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e180] [cursor=pointer]: 
+          - text: Acessar Criador
+  - generic [ref=e182]:
+    - heading "Ferramentas Essenciais" [level=2] [ref=e183]
+    - paragraph [ref=e184]: Stack completo para criar e escalar seu negócio digital
+    - generic [ref=e185]:
+      - generic [ref=e186]:
+        - heading "Manus" [level=3] [ref=e189]
+        - paragraph [ref=e190]: Ferramenta de criação de conteúdo que transforma ideias em produtos digitais profissionais.
+        - link " Acessar Manus" [ref=e191] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e192] [cursor=pointer]: 
+          - text: Acessar Manus
+      - generic [ref=e193]:
+        - heading "Gamma App" [level=3] [ref=e196]
+        - paragraph [ref=e197]: Criação de apresentações e landing pages profissionais com IA em minutos.
+        - link " Acessar Gamma" [ref=e198] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e199] [cursor=pointer]: 
+          - text: Acessar Gamma
+      - generic [ref=e200]:
+        - heading "Fireshot" [level=3] [ref=e203]
+        - paragraph [ref=e204]: Captura de tela profissional para documentar e apresentar seus projetos.
+        - link " Acessar Fireshot" [ref=e205] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e206] [cursor=pointer]: 
+          - text: Acessar Fireshot
+      - generic [ref=e207]:
+        - heading "Lovable.dev" [level=3] [ref=e210]
+        - paragraph [ref=e211]: Desenvolvimento de websites e aplicações com IA de forma rápida e profissional.
+        - link " Acessar Lovable" [ref=e212] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e213] [cursor=pointer]: 
+          - text: Acessar Lovable
+  - generic [ref=e215]:
+    - heading "Funil Igoriano em Perspectiva" [level=2] [ref=e216]
+    - paragraph [ref=e217]: Metodologia completa para construir funis que convertem
+    - generic [ref=e218]:
+      - generic [ref=e219]:
+        - generic [ref=e220]: "1"
+        - heading "Atração" [level=3] [ref=e221]
+        - paragraph [ref=e222]: Use o Carrossel de Reels para gerar tráfego qualificado e criar conexão emocional com sua audiência.
+        - generic [ref=e223]:
+          - generic [ref=e224]:
+            - generic [ref=e225]: 
+            - text: Criador de Conteúdo
+          - generic [ref=e226]:
+            - generic [ref=e227]: 
+            - text: Estratégias de Reels
+      - generic [ref=e228]:
+        - generic [ref=e229]: "2"
+        - heading "Interesse" [level=3] [ref=e230]
+        - paragraph [ref=e231]: Aplique NAIE 2.0 para criar anúncios que despertam interesse genuíno e geram engajamento.
+        - generic [ref=e232]:
+          - generic [ref=e233]:
+            - generic [ref=e234]: 
+            - text: Especialista em Anúncios
+          - generic [ref=e235]:
+            - generic [ref=e236]: 
+            - text: NAIE 2.0
+      - generic [ref=e237]:
+        - generic [ref=e238]: "3"
+        - heading "Desejo" [level=3] [ref=e239]
+        - paragraph [ref=e240]: Use Dom Palavrão da Copy para criar textos persuasivos que transformam interesse em desejo de compra.
+        - generic [ref=e241]:
+          - generic [ref=e242]:
+            - generic [ref=e243]: 
+            - text: Dom Palavrão
+          - generic [ref=e244]:
+            - generic [ref=e245]: 
+            - text: Copy Persuasiva
+      - generic [ref=e246]:
+        - generic [ref=e247]: "4"
+        - heading "Ação" [level=3] [ref=e248]
+        - paragraph [ref=e249]: Finalize com bônus irresistíveis e order bumps que garantem a conversão e aumentam o ticket médio.
+        - generic [ref=e250]:
+          - generic [ref=e251]:
+            - generic [ref=e252]: 
+            - text: Criador de Bônus
+          - generic [ref=e253]:
+            - generic [ref=e254]: 
+            - text: Otimização
+  - generic [ref=e256]:
+    - heading "Planilha Completa - Todos os Robôs em Um Lugar" [level=2] [ref=e257]
+    - paragraph [ref=e258]: Acesso direto a todos os robôs e ferramentas do curso inteiro
+    - generic [ref=e259]:
+      - generic [ref=e260]:
+        - generic [ref=e262]: 
+        - generic [ref=e263]:
+          - heading "ROBÔS DO CURSO INTEIRO num Único Lugar - 50k" [level=3] [ref=e264]
+          - paragraph [ref=e265]: Planilha Google com todos os robôs, ferramentas e links organizados por categoria. Acesso vitalício e atualizações constantes.
+          - generic [ref=e266]:
+            - generic [ref=e267]:
+              - generic [ref=e268]: 
+              - text: 15+ Robôs Exclusivos
+            - generic [ref=e269]:
+              - generic [ref=e270]: 
+              - text: Ferramentas Organizadas
+            - generic [ref=e271]:
+              - generic [ref=e272]: 
+              - text: Atualizações Constantes
+            - generic [ref=e273]:
+              - generic [ref=e274]: 
+              - text: Acesso Vitalício
+      - link " Acessar Planilha Completa" [ref=e276] [cursor=pointer]:
+        - /url: https://docs.google.com/spreadsheets/d/1TbYsyE6Ho-dYS2ejYJo8AIi8hDAdgsNyWODFcJcEA4I/edit?usp=sharing
+        - generic [ref=e277] [cursor=pointer]: 
+        - text: Acessar Planilha Completa
+  - generic [ref=e279]:
+    - heading "Entre em Contato" [level=2] [ref=e280]
+    - paragraph [ref=e281]: Tem dúvidas? Quer uma consultoria personalizada? Fale conosco!
+    - generic [ref=e282]:
+      - generic [ref=e283]:
+        - generic [ref=e284]:
+          - generic [ref=e286]: 
+          - generic [ref=e287]:
+            - heading "Email" [level=3] [ref=e288]
+            - paragraph [ref=e289]: contato@metodoigoriano.com
+        - generic [ref=e290]:
+          - generic [ref=e292]: 
+          - generic [ref=e293]:
+            - heading "Telefone" [level=3] [ref=e294]
+            - paragraph [ref=e295]: +55 (11) 99999-9999
+        - generic [ref=e296]:
+          - generic [ref=e298]: 
+          - generic [ref=e299]:
+            - heading "Horário" [level=3] [ref=e300]
+            - paragraph [ref=e301]: "Segunda a Sexta: 9h às 18h"
+      - generic [ref=e302]:
+        - generic [ref=e303]:
+          - generic [ref=e304]: Nome Completo
+          - textbox "Nome Completo" [ref=e305]
+        - generic [ref=e306]:
+          - generic [ref=e307]: Email
+          - textbox "Email" [ref=e308]
+        - generic [ref=e309]:
+          - generic [ref=e310]: Telefone
+          - textbox "Telefone" [ref=e311]
+        - generic [ref=e312]:
+          - generic [ref=e313]: Assunto
+          - combobox "Assunto" [ref=e314]:
+            - option "Selecione um assunto" [selected]
+            - option "Consultoria Personalizada"
+            - option "Dúvidas sobre o Método"
+            - option "Suporte Técnico"
+            - option "Proposta de Parceria"
+            - option "Outros"
+        - generic [ref=e315]:
+          - generic [ref=e316]: Mensagem
+          - textbox "Mensagem" [ref=e317]
+        - button " Enviar Mensagem" [ref=e318] [cursor=pointer]:
+          - generic [ref=e319] [cursor=pointer]: 
+          - text: Enviar Mensagem
+  - generic [ref=e322]:
+    - heading "Transforme Seu Marketing Digital Hoje" [level=2] [ref=e323]
+    - paragraph [ref=e324]: Acesse todos os robôs, metodologias e ferramentas que já transformaram mais de 50.000 empreendedores
+    - link " Começar Agora" [ref=e326] [cursor=pointer]:
+      - /url: https://docs.google.com/spreadsheets/d/1TbYsyE6Ho-dYS2ejYJo8AIi8hDAdgsNyWODFcJcEA4I/edit?usp=sharing
+      - generic [ref=e327] [cursor=pointer]: 
+      - text: Começar Agora
+  - contentinfo [ref=e328]:
+    - generic [ref=e329]:
+      - generic [ref=e330]:
+        - generic [ref=e331]:
+          - heading " Método Igoriano" [level=3] [ref=e332]:
+            - generic [ref=e333]: 
+            - text: Método Igoriano
+          - paragraph [ref=e334]: Revolucionando o marketing digital com IA e metodologias comprovadas.
+        - generic [ref=e335]:
+          - heading "Links Rápidos" [level=4] [ref=e336]
+          - list [ref=e337]:
+            - listitem [ref=e338]:
+              - link "Metodologia" [ref=e339] [cursor=pointer]:
+                - /url: "#metodologia"
+            - listitem [ref=e340]:
+              - link "Robôs" [ref=e341] [cursor=pointer]:
+                - /url: "#robos"
+            - listitem [ref=e342]:
+              - link "Ferramentas" [ref=e343] [cursor=pointer]:
+                - /url: "#ferramentas"
+            - listitem [ref=e344]:
+              - link "Planilha" [ref=e345] [cursor=pointer]:
+                - /url: "#planilha"
+        - generic [ref=e346]:
+          - heading "Contato" [level=4] [ref=e347]
+          - paragraph [ref=e348]: Transformando negócios através da tecnologia
+      - paragraph [ref=e350]: © 2024 Método Igoriano. Todos os direitos reservados.
+```
